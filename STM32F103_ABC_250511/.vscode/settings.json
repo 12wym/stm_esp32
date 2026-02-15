@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.ino": "C",
+        "initial_driver.h": "c",
+        "timer_driver.h": "c"
+    }
+}
